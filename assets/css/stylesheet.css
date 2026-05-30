@@ -1,0 +1,570 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bs-danger: #DD6249;
+    --bs-danger-rgb: rgb221, 98, 73;
+    --bs-warning: #E8A94C;
+    --bs-warning-rgb: 232, 169, 76;
+    --bs-success: #ABB249;
+    --bs-success-rgb: 171, 178, 73;
+    --bs-light: #ffffff;
+    --bs-light-rgb: 255, 255, 255;
+    --bs-dark: #000000;
+    --bs-dark-rgb: 24, 24, 24;
+    --bg-color: #FFF0F7;
+    --title-text: 'Sentient';
+    --sub-title-text: 'Manrope';
+}
+
+body {
+    background-color: var(--bg-color);
+    font-size: 16px;
+    font-family: var(--sub-title-text);
+    font-weight: 400;
+    color: var(--bs-dark);
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.py-80 {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.pt-80 {
+    padding-top: 80px;
+}
+
+.pb-80 {
+    padding-bottom: 80px;
+}
+
+.my-40 {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.mt-40 {
+    margin-top: 40px;
+}
+
+.mb-40 {
+    margin-bottom: 40px;
+}
+
+.my-12 {
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.mt-12 {
+    margin-top: 12px;
+}
+
+.mb-12 {
+    margin-bottom: 12px;
+}
+
+.letter-space {
+    letter-spacing: 1px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: var(--title-text);
+}
+
+.title h1 {
+    font-size: 80px;
+}
+
+.title h2 {
+    font-size: 40px;
+}
+
+.title h4{
+    font-size: 24px;
+}
+
+.title h5 {
+    font-size: 20px;
+}
+
+.sub-title {
+    color: var(--bs-dark);
+    letter-spacing: 1px;
+    font-family: var(--sub-title-text);
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.sub-header {
+    font-size: 14px;
+    text-align: center;
+}
+
+.btn-close {
+    --bs-btn-close-focus-shadow: none;
+    margin-right: 48px;
+}
+
+
+.custom-navbar {
+    background-color: #fff;
+    border-radius: 60px;
+    padding: 6px 35px;
+    position: relative;
+}
+
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nav-link {
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--bs-danger);
+}
+
+.cart-icon i {
+    font-size: 20px;
+}
+
+.navbar-toggler i {
+    font-size: 24px;
+}
+
+.hero-section,
+.hero-section-about,
+.hero-section-shop,
+.passion-section {
+    background-image: url('../images/hero/hero.png');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 210px 0 230px;
+}
+
+.hero-section-about {
+    background-image: url('../images/about/about-hero.png');
+}
+
+.hero-section-shop {
+    background-image: url('../images/shop/shop-hero.png');
+}
+
+.passion-section {
+    background-image: url('../images/about/passion.png');
+    padding: 0;
+    height: 738px;
+    padding: 220px 0 180px;
+}
+
+.btn-light {
+    padding: 10.5px 27px;
+    transition: all 0.3s;
+    --bs-btn-color: #000;
+    --bs-btn-bg: #fff;
+    --bs-btn-border-color: #fff;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #DD6249;
+    --bs-btn-hover-border-color: #DD6249;
+    --bs-btn-focus-shadow-rgb: #DD6249;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #DD6249;
+    --bs-btn-active-border-color: #DD6249;
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #000;
+    --bs-btn-disabled-bg: #fff;
+    --bs-btn-disabled-border-color: #fff;
+}
+
+.dream-section {
+    overflow: hidden;
+}
+
+.dream-img {
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.dream-img img {
+    height: 735px;
+    object-fit: cover;
+    transition: all 0.5s;
+}
+
+.dream-img:hover img {
+    transform: scale(1.1);
+}
+
+.dream-content p,
+.safe-content p,
+.muse-content p {
+    line-height: 1.5;
+}
+
+.dream-content {
+    padding: 0 79px;
+}
+
+.muse-content {
+    padding: 0 150px;
+}
+
+.btn-success {
+    padding-bottom: 10.5px;
+    padding-top: 10.5px;
+}
+
+.btn-success {
+    transition: all 0.3s;
+    --bs-btn-color: #000;
+    --bs-btn-bg: #ABB249;
+    --bs-btn-border-color: #ABB249;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #DD6249;
+    --bs-btn-hover-border-color: #DD6249;
+    --bs-btn-focus-shadow-rgb: 60, 153, 110;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #DD6249;
+    --bs-btn-active-border-color: #DD6249;
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #000;
+    --bs-btn-disabled-bg: #ABB249;
+    --bs-btn-disabled-border-color: #ABB249;
+}
+
+.safe-icon i {
+    padding: 6px;
+    background-color: var(--bs-warning);
+    border-radius: 50%;
+    font-size: 28px;
+}
+
+.fragrance-section {
+    overflow: hidden;
+}
+
+/* Product Card */
+
+.fragrance-card {
+    text-align: center;
+}
+
+/* Image Box */
+
+.product-img {
+    background-color: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.product-img img {
+    height: 421px;
+    object-fit: contain;
+    transition: 0.4s ease;
+    z-index: -1;
+}
+
+.fragrance-card:hover .product-img img {
+    transform: scale(1.05);
+}
+
+/* Badge */
+
+.sale-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #D89B35;
+    color: #000;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    z-index: 1;
+}
+
+.product-content {
+    margin-top: 12px;
+}
+
+.product-content p {
+    font-size: 14px;
+}
+
+.marquee-section {
+    background-color: #D89B35;
+
+    overflow: hidden;
+
+    padding: 14px 0;
+}
+
+.marquee-wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.marquee-content {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    animation: marqueeMove 18s linear infinite;
+}
+
+.marquee-content .title h2 {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    white-space: nowrap;
+}
+
+@keyframes marqueeMove {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--bs-dark);
+    background-color: var(--bs-light);
+}
+
+.accordion {
+    --bs-accordion-btn-focus-box-shadow: none;
+}
+
+
+
+
+
+@media (max-width: 1199px) {
+
+    .hero-section,
+    .hero-section-about,
+    .hero-section-shop {
+        padding: 200px 0 160px;
+    }
+
+    .title h1 {
+        font-size: 68px;
+    }
+
+    .passion-section {
+        height: 630px;
+    }
+
+    .dream-img img {
+        height: 650px;
+    }
+
+    .muse-content {
+    padding: 0 50px;
+}
+}
+
+
+@media (max-width: 991px) {
+
+    .custom-navbar {
+        border-radius: 30px;
+        padding: 20px;
+    }
+
+    .logo {
+        position: static;
+        transform: none;
+    }
+
+    .navbar-collapse {
+        padding-top: 20px;
+    }
+
+    .navbar-nav {
+        gap: 10px;
+    }
+
+    .nav-link {
+        padding: 10px 0;
+    }
+
+    .hero-section,
+    .hero-section-about,
+    .hero-section-shop {
+        padding: 180px 0 140px;
+    }
+
+    .title h1 {
+        font-size: 56px;
+    }
+
+    .title h2 {
+        font-size: 38px;
+    }
+
+    .marquee-img img {
+        height: 38px;
+        width: 38px;
+    }
+
+    .passion-section {
+        height: 560px;
+    }
+
+    .dream-img img {
+        height: 580px;
+    }
+
+}
+
+
+/* Tablet */
+@media (max-width: 767px) {
+
+    .sub-header {
+        font-size: 13px;
+        text-align: start;
+    }
+
+    .btn-close {
+        font-size: 11px;
+        margin-right: 12px;
+    }
+
+    .custom-navbar {
+        padding: 16px 18px;
+    }
+
+    .nav-link {
+        font-size: 12px;
+    }
+
+    .hero-section,
+    .hero-section-about,
+    .hero-section-shop {
+        padding: 160px 0 120px;
+        background-position: center;
+    }
+
+    .title h1 {
+        font-size: 42px;
+    }
+
+    .hero-section .btn-light,
+    .hero-section-about .btn-light {
+        padding: 11px 22px;
+        font-size: 11px;
+    }
+
+    .passion-section {
+        height: 500px;
+    }
+
+    .title h2 {
+        font-size: 32px;
+    }
+
+    .marquee-img img {
+        height: 32px;
+        width: 32px;
+    }
+
+    .dream-content,
+    .muse-content{
+        padding: 0 0;
+    }
+
+    .dream-content p,
+    .muse-content p,.safe-content p {
+        font-size: 14px;
+    }
+
+    .dream-img img {
+        height: 530px;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 575px) {
+
+    .sub-header {
+        font-size: 12px;
+    }
+
+    .btn-close {
+        font-size: 10px;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    .custom-navbar {
+        border-radius: 20px;
+    }
+
+    .navbar-toggler i {
+        font-size: 22px;
+    }
+
+    .hero-section,
+    .hero-section-about,
+    .hero-section-shop {
+        padding: 140px 0 100px;
+    }
+
+    .title h1 {
+        font-size: 32px;
+    }
+
+    .hero-section .btn-light,
+    .hero-section-about .btn-light {
+        padding: 10px 18px;
+        font-size: 10px;
+    }
+
+    .passion-section {
+        height: 350px;
+    }
+
+    .title h2 {
+        font-size: 30px;
+    }
+
+    .marquee-img img {
+        height: 30px;
+        width: 30px;
+    }
+
+    .dream-img img {
+        height: auto;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}
