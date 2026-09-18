@@ -91,8 +91,13 @@ h5 {
     font-size: 40px;
 }
 
-.title h4{
+.title h3 {
+    font-size: 32px;
+}
+
+.title h4 {
     font-size: 24px;
+    transition: 0.3s ease;
 }
 
 .title h5 {
@@ -193,6 +198,15 @@ h5 {
     --bs-btn-disabled-border-color: #fff;
 }
 
+.hey .word {
+    display: inline-block;
+    opacity: 0;
+}
+
+.hero-btn {
+    opacity: 0;
+}
+
 .dream-section {
     overflow: hidden;
 }
@@ -260,13 +274,9 @@ h5 {
     overflow: hidden;
 }
 
-/* Product Card */
-
 .fragrance-card {
     text-align: center;
 }
-
-/* Image Box */
 
 .product-img {
     background-color: #fff;
@@ -284,8 +294,6 @@ h5 {
 .fragrance-card:hover .product-img img {
     transform: scale(1.05);
 }
-
-/* Badge */
 
 .sale-badge {
     position: absolute;
@@ -357,9 +365,235 @@ h5 {
     --bs-accordion-btn-focus-box-shadow: none;
 }
 
+.blog-card {
+    transition: 0.4s ease;
+}
+
+.blog-img {
+    border-radius: 14px;
+}
+
+.blog-img img {
+    height: 384px;
+    object-fit: cover;
+    transition: 0.5s ease;
+}
+
+.blogPost-img {
+    border-radius: 26px;
+}
+
+.blogPost-img img {
+    width: 100%;
+    object-fit: cover;
+    transition: 0.5s ease;
+}
+
+.blog-img:hover img,
+.blogPost-img:hover img {
+    transform: scale(1.06);
+}
+
+.blog-content {
+    margin-top: 32px;
+}
+
+.blog-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 8px 16px;
+    border-radius: 30px;
+}
+
+.blog-badge i {
+    font-size: 8px;
+}
+
+.blog-badge.news {
+    border: 1px solid var(--bs-danger);
+    color: var(--bs-danger);
+}
+
+.blog-badge.product {
+    border: 1px solid var(--bs-success);
+    color: var(--bs-success);
+}
 
 
+.blog-content:hover .title h4 {
+    color: var(--bs-success);
+}
 
+.custom-input {
+    background: transparent;
+    border: 1px solid var(--bs-dark);
+    border-radius: 16px;
+    padding: 10px 22px;
+    font-size: 16px;
+    box-shadow: none !important;
+}
+
+.custom-input-cart {
+    background: transparent;
+    border: 1px solid var(--bs-dark);
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 16px;
+    box-shadow: none !important;
+    width: 16%;
+}
+
+
+.custom-input:focus,
+.custom-input-cart:focus {
+    border-color: var(--bs-dark);
+    background: transparent;
+}
+
+.custom-textarea {
+    height: 180px !important;
+    resize: none;
+    padding-top: 18px;
+}
+
+.testimonial-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 30px;
+    height: 100%;
+}
+
+.rating {
+    font-size: 18px;
+    letter-spacing: 4px;
+}
+
+.client img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.testimonial-nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 40px;
+}
+
+.testimonial-prev,
+.testimonial-next {
+    width: 48px;
+    height: 48px;
+    background: #fff;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.testimonial-prev:hover,
+.testimonial-next:hover {
+    background: var(--bs-success);
+    color: white;
+}
+
+.footer-section {
+    background: var(--bs-danger);
+    color: var(--bs-light);
+    overflow: hidden;
+}
+
+.footer-logo {
+    color: #fff;
+    font-size: 34px;
+}
+
+.footer-logo:hover {
+    color: #fff;
+}
+
+/* Subscribe */
+
+.subscribe-form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.subscribe-form input {
+    flex: 1;
+    min-width: 220px;
+    height: 41px;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    padding: 0 20px;
+}
+
+.subscribe-form button {
+    height: 41px;
+    padding: 0 24px;
+    border: none;
+    border-radius: 50px;
+    background: #fff;
+    color: #000;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.subscribe-form button:hover {
+    background: var(--bs-success);
+    color: #fff;
+}
+
+/* Links */
+
+.footer-section h5 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.footer-section ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.footer-section li {
+    margin-bottom: 10px;
+}
+
+.footer-section a {
+    color: #fff;
+    transition: .3s;
+}
+
+.footer-section a:hover {
+    color: #f6d7cb;
+}
+
+
+/* Bottom */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* ==================== */
 
 @media (max-width: 1199px) {
 
@@ -382,8 +616,8 @@ h5 {
     }
 
     .muse-content {
-    padding: 0 50px;
-}
+        padding: 0 50px;
+    }
 }
 
 
@@ -425,6 +659,10 @@ h5 {
         font-size: 38px;
     }
 
+    .title h3 {
+        font-size: 30px;
+    }
+
     .marquee-img img {
         height: 38px;
         width: 38px;
@@ -436,6 +674,12 @@ h5 {
 
     .dream-img img {
         height: 580px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
     }
 
 }
@@ -470,7 +714,7 @@ h5 {
     }
 
     .title h1 {
-        font-size: 42px;
+        font-size: 46px;
     }
 
     .hero-section .btn-light,
@@ -487,23 +731,37 @@ h5 {
         font-size: 32px;
     }
 
+    .title h3 {
+        font-size: 28px;
+    }
+
     .marquee-img img {
         height: 32px;
         width: 32px;
     }
 
     .dream-content,
-    .muse-content{
+    .muse-content {
         padding: 0 0;
     }
 
     .dream-content p,
-    .muse-content p,.safe-content p {
+    .muse-content p,
+    .safe-content p {
         font-size: 14px;
     }
 
     .dream-img img {
         height: 530px;
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+    }
+
+    .subscribe-form input,
+    .subscribe-form button {
+        width: 100%;
     }
 
 }
@@ -538,7 +796,19 @@ h5 {
     }
 
     .title h1 {
-        font-size: 32px;
+        font-size: 40px;
+    }
+
+    .title h2 {
+        font-size: 30px;
+    }
+
+    .title h3 {
+        font-size: 26px;
+    }
+
+    .title h4 {
+        font-size: 20px;
     }
 
     .hero-section .btn-light,
@@ -549,10 +819,6 @@ h5 {
 
     .passion-section {
         height: 350px;
-    }
-
-    .title h2 {
-        font-size: 30px;
     }
 
     .marquee-img img {
